@@ -1,0 +1,855 @@
+/* Dentro de app.css */
+
+/* Estilo general del panel */
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px; /* Tamaño de fuente personalizado */
+  color: white;
+}
+
+/* Estilo de los botones */
+.boton-activar,
+.boton-configurar,
+.boton-desactivar,
+.boton-guardar-fecha {
+  background-color: #4caf50; /* Verde cuando activo */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px; /* Tamaño de fuente personalizado */
+  outline: none;
+}
+
+.boton-activar:hover,
+.boton-configurar:hover,
+.boton-desactivar:hover,
+.boton-guardar-fecha:hover {
+  background-color: #d32f2f; /* Rojo cuando no activo (hover) */
+}
+
+/* Dentro de app.css */
+
+/* Estilo de los elementos de la lista */
+.negocios-lista {
+  list-style-type: none;
+  padding: 0;
+  display: flex; /* Cambia el diseño a un flujo flex */
+  flex-direction: column; /* Organiza los elementos en una columna */
+}
+
+.negocio-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.negocio-nombre {
+  font-weight: bold;
+  font-size: 16px; /* Tamaño de fuente personalizado */
+  flex: 2; /* Expande el nombre del negocio */
+}
+
+.negocio-estado {
+  font-size: 14px; /* Tamaño de fuente personalizado */
+  color: #333; /* Color de texto más oscuro */
+  flex: 1; /* Espacio para el estado */
+  text-transform: uppercase; /* Convertir el texto a mayúsculas */
+}
+
+.negocio-fecha {
+  font-size: 12px; /* Tamaño de fuente personalizado */
+  color: #0c0c0c;
+  flex: 2; /* Espacio para la fecha */
+}
+
+/* Botones a la derecha */
+.negocio-botones {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex: 1;
+}
+
+/* Cambia el color de fondo cuando está activo */
+.negocio-activo {
+  background-color: #4caf50; /* Verde cuando activo */
+  color: white; /* Texto en color blanco cuando activo */
+}
+
+/* Cambia el color de fondo cuando está desactivado */
+.negocio-desactivo {
+  background-color: #d32f2f; /* Rojo cuando no activo */
+  color: white; /* Texto en color blanco cuando no activo */
+}
+/* Estilo general de la página web */
+body {
+  background-color: #ffffff; /* Fondo blanco para la página */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Estilo del panel */
+.App {
+  padding: 20px; /* Espacio interior en la parte superior */
+}
+
+/* Estilo de la tabla */
+/* Estilo de la tabla */
+/* Estilo de la tabla */
+table {
+  width: 100%;
+  background-color: #f9f9f9; /* Fondo gris para la tabla */
+  border-collapse: collapse;
+  margin-top: 20px; /* Espacio desde la parte superior de la página */
+  color: #000; /* Color del texto en la tabla (negro) */
+}
+
+/* Estilo de los elementos de la tabla (filas) */
+.negocio-fila {
+  background-color: #d32f2f; /* Rojo por defecto para inactivo */
+  color: white;
+  transition: background-color 0.3s;
+}
+
+/* Cambia el fondo a verde cuando está activo */
+.negocio-fila.activo {
+  background-color: #4caf50; /* Verde cuando activo */
+}
+
+/* Cambia el fondo a dorado cuando es vip */
+.negocio-fila.vip {
+  background-color: gold; /* Dorado cuando es vip */
+}
+
+/* Cambia el fondo a azul cuando es normal */
+.negocio-fila.normal {
+  background-color: #2196F3; /* Azul cuando es normal */
+}
+
+
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+/* Mover el selector de fecha arriba */
+.configuracion-fecha {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.configuracion-fecha input[type="datetime-local"] {
+  margin-bottom: 10px; /* Espacio entre el selector de fecha y el botón */
+}
+
+/* Otros estilos existentes pueden permanecer iguales */
+/* ... */
+
+
+
+
+/* Dentro de app.css */
+
+/* Estilo general del panel */
+.App {
+  font-family: Arial, sans-serif;
+  background-color: white; /* Fondo blanco */
+}
+
+.App-header {
+  background-color: #282c34;
+  font-size: 18px;
+  color: white;
+}
+
+h1 {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f2f2f2; /* Fondo gris */
+}
+
+/* Estilo de los botones */
+.boton-activar,
+.boton-mensaje-bienvenida,
+.boton-mensaje-vencimiento,
+.boton-configurar,
+.boton-desactivar,
+.boton-guardar-fecha,
+.boton-contratacion-normal,
+.boton-contratacion-vip {
+  background-color: #4caf50; /* Verde cuando activo */
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  margin: 4px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 12.5px;
+  outline: none;
+}
+
+.boton-activar:hover,
+.boton-configurar:hover,
+.boton-desactivar:hover,
+.boton-guardar-fecha:hover,
+.boton-contratacion-normal:hover,
+.boton-contratacion-vip:hover {
+  background-color: #d32f2f; /* Rojo cuando no activo (hover) */
+}
+
+.boton-contratacion-normal {
+  background-color: #2196F3; /* Azul para contratación normal */
+}
+
+.boton-contratacion-vip {
+  background-color: gold; /* Dorado para contratación VIP */
+}
+
+.boton-mensaje-bienvenida {
+  background-color: blue; /* Dorado para contratación VIP */
+}
+
+.boton-mensaje-vencimiento {
+  background-color: purple; /* Dorado para contratación VIP */
+}
+
+/* Estilo de las filas de negocio */
+.negocio-fila.activo {
+  background-color: #4caf50; /* Fondo verde cuando activo */
+  color: white;
+}
+
+.negocio-fila.inactivo {
+  background-color: #d32f2f; /* Fondo rojo cuando inactivo */
+  color: white;
+}
+/* Dentro de app.css */
+
+.configuracion-fecha {
+  position: absolute;
+  top: 0; /* Coloca el cuadro en la parte superior */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  z-index: 2; /* Asegura que esté en la parte superior */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* Dentro de app.css */
+
+/* Estilo de la tabla para dispositivos móviles */
+/* Dentro de app.css */
+
+/* Estilo de la tabla para dispositivos móviles */
+@media only screen and (max-width: 600px) {
+  .App-header {
+    min-height: 60vh; /* Altura más pequeña para dispositivos móviles */
+  }
+
+  /* Estilos para botones en dispositivos móviles */
+  .boton-activar,
+  .boton-configurar,
+  .boton-desactivar,
+  .boton-guardar-fecha {
+    padding: 8px 15px; /* Tamaño reducido de padding */
+    font-size: 12px; /* Fuente más pequeña */
+  }
+}
+
+/* Estilo de los botones */
+.boton-activar,
+.boton-configurar,
+.boton-desactivar,
+.boton-guardar-fecha {
+  background-color: #4caf50; /* Verde cuando activo */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  outline: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton-activar:hover,
+.boton-configurar:hover,
+.boton-desactivar:hover,
+.boton-guardar-fecha:hover {
+  background-color: #3e8e41; /* Verde oscuro en hover */
+  transform: scale(1.05); /* Efecto de crecimiento al pasar el ratón */
+}
+
+/* Estilo de los elementos de la lista */
+.negocios-lista {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.negocio-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+
+  th,
+  td {
+    display: block;
+    text-align: center; /* Alinea todo al centro */
+  }
+
+  th {
+    font-weight: bold;
+  }
+
+  td {
+    text-align: center; /* Alinea el contenido de las celdas al centro */
+  }
+
+  th,
+  td {
+    padding: 10px;
+    border: none;
+  }
+
+  thead {
+    display: none;
+  }
+  .search-container {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  
+  /* Estilos para el campo de entrada de búsqueda */
+  .search-container input {
+    width: 80%; /* Ancho ajustado para móviles */
+    padding: 8px 12px; /* Ajuste de padding */
+    border-radius: 20px; /* Bordes más redondeados */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    /* Otros estilos existentes */
+  }
+
+  tr {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    display: flex; /* Cambia a diseño flexible */
+    flex-direction: column; /* Apila las columnas verticalmente */
+    align-items: center; /* Alinea al centro verticalmente */
+  }
+
+  .acciones {
+    text-align: center;
+  }
+
+  .negocio-nombre {
+    flex: 1; /* Expande el nombre al 100% del ancho */
+  }
+
+  .negocio-estado,
+  .negocio-fecha {
+    flex: 1; /* Expande estado y fecha al 100% del ancho */
+  }
+
+  .acciones {
+    flex: 1; /* Expande las acciones al 100% del ancho */
+  }
+  /* App.css */
+
+
+body {
+  background-color: #1f1f1f; /* Fondo oscuro */
+  color: #fff; /* Texto blanco */
+  font-family: 'Arial', sans-serif;
+}
+
+.login-form {
+  background-color: #333; /* Fondo del formulario */
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20% auto;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0px 0px 10px 0px #000; /* Sombra */
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: #444; /* Fondo oscuro para los inputs */
+  color: #fff; /* Texto blanco en los inputs */
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #28a745; /* Color verde */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #218838; /* Color verde oscuro al pasar el ratón */
+}
+
+.login-error {
+  color: #dc3545; /* Color rojo para el mensaje de error */
+  margin-top: 10px;
+}
+
+/* Add more styles for your panel control as needed */
+
+}
+/* Estilos para el contenedor del buscador */
+.search-container {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+right: 50px;
+}
+
+/* Estilos para el campo de entrada de búsqueda */
+.search-container input {
+  width: 300px; /* Ancho del campo de búsqueda */
+  padding: 10px 15px 10px 40px; /* Espaciado interno ajustado para el icono */
+  border: 1px solid #ddd; /* Borde sutil */
+  border-radius: 16px; /* Bordes redondeados */
+  font-size: 16px; /* Tamaño de fuente */
+  background-image: url('../public/busqueda.png'); /* Ruta a tu icono de lupa */
+  background-position: 10px center; /* Posición del icono dentro del campo */
+  background-repeat: no-repeat; /* Evita que el icono se repita */
+  background-size: 20px 20px; /* Tamaño del icono */
+  /* Ajusta la posición del texto y del placeholder */
+  text-indent: 5px; /* Ajusta esto según el tamaño de tu icono */
+  margin-right: 50px;
+}
+
+/* Asegúrate de reemplazar 'path_to_your_lupa_icon.png' con la ruta real a tu imagen del icono de lupa */
+
+/* Estilos para el campo de entrada de búsqueda al enfocar */
+.search-container input:focus {
+  outline: none; /* Eliminar el contorno predeterminado */
+  border-color: #007bff; /* Color de borde al enfocar */
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25); /* Sombra ligera al enfocar */
+}
+.color-indicador {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.verde {
+  background-color: green;
+}
+
+.rojo {
+  background-color: red;
+}
+/* Estilos para los inputs */
+.herramientas-negocio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Espacio entre los contenedores de input y botón */
+}
+
+.input-container {
+  flex: 0 0 calc(25% - 20px); /* Ancho para 4 elementos por fila con espacio entre ellos */
+  display: flex; /* Cambio a flex para alinear los elementos horizontalmente */
+  align-items: center; /* Alinea los elementos verticalmente */
+}
+
+.input-actualizar {
+  width: calc(70% - 10px); /* Ancho para el input */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.boton-actualizar {
+  width: calc(30% - 10px); /* Ancho para el botón */
+  margin-left: 10px; /* Espacio entre el input y el botón */
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-actualizar:hover {
+  background-color: #45a049;
+}
+/* DropZone.css */
+
+.dropzone-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px; /* Altura deseada del cuadro */
+}
+
+.dropzone {
+  border: 2px dashed #ccc;
+  padding: 20px;
+  width: 300px; /* Ancho deseado del cuadro */
+  height: 100%; /* El cuadro tomará la altura del contenedor */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.uploaded-image {
+  max-width: 100%;
+  max-height: 100%;
+}
+.drag-and-drop-area {
+  border: 2px dashed #cccccc;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  color: #999999;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 50px;
+}
+
+.drag-and-drop-area:hover {
+  background-color: #f9f9f9;
+}
+
+.dragged-image-preview {
+  margin-top: 10px;
+}
+
+.dragged-image-preview img {
+  max-width: 100%;
+  max-height: 150px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.boton-actualizar,
+.boton-guardar-fecha,
+.boton-login {
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.boton-actualizar:hover,
+.boton-guardar-fecha:hover,
+.boton-login:hover {
+  background-color: #0056b3;
+}
+
+.uploaded-image-url {
+  margin-top: 20px;
+}
+
+.uploaded-image-url p {
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.uploaded-image-url .image-url-text {
+  font-size: 0.8rem;
+  color: #61dafb;
+}
+
+.ok-button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.nip-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto; /* Centrando horizontalmente y agregando margen superior e inferior */
+  padding: 15px; /* Ajuste de padding para no estar tan pegado a los bordes */
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 400px; /* Ajuste del ancho máximo del contenedor */
+}
+
+.input-nip {
+  width: 100%;
+  max-width: 300px; /* Ajuste del ancho máximo del input */
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.boton-nip {
+  width: 100%;
+  max-width: 300px; /* Ajuste del ancho máximo del botón */
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-nip:hover {
+  background-color: #0056b3;
+}
+
+.nip-error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.modal-body {
+  margin-top: 20px;
+}
+
+.modal-footer {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+.nip-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+}
+
+.input-nip {
+  width: 100%;
+  max-width: 220px;
+  padding: 6px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.btn-nip {
+  padding: 6px 12px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s;
+  margin-top: .5rem;
+}
+
+.btn-nip:hover {
+  background-color: #0056b3;
+}
+
+.upload-container {
+  padding: 12px;
+  border: 1px dashed #007BFF;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.drag-and-drop-area {
+  border: 2px dashed #007BFF;
+  border-radius: 6px;
+  padding: 18px;
+  margin-bottom: 10px;
+}
+
+.drag-text {
+  font-size: 12px;
+  color: #555;
+}
+
+.image-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.image-preview-item {
+  position: relative;
+  text-align: center;
+}
+
+.image-preview {
+  max-width: 100%;
+  border-radius: 4px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.empty-slot {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  color: #999;
+  font-size: 12px;
+}
+
+.image-url-text {
+  font-size: 10px;
+  color: #007BFF;
+  text-decoration: none;
+  margin-top: 4px;
+}
+
+.upload-btn, .ok-btn {
+  padding: 6px 12px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s;
+}
+
+.upload-btn:hover, .ok-btn:hover {
+  background-color: #0056b3;
+}
